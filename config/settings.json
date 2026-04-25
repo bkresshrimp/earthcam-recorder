@@ -1,0 +1,8 @@
+{
+  "earthcam_url": "https://www.earthcam.com/world/puertorico/fajardo/?cam=palomino_beach_pr", 
+  "recording_duration": 15, 
+  "output_folder": "videos", 
+  "log_folder": "logs",
+  "output_format": "mp4",
+  "filename_prefix": "earthcam"
+}

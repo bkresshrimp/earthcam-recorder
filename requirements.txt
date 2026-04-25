@@ -1,0 +1,6 @@
+requests
+schedule
+opencv-python
+numpy
+ffmpeg-python
+streamlink
